@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "director": "Christopher Nolan",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "rating": 8.8
+  },
+  {
+    "id": 2,
+    "title": "Spider Man",
+    "director": "Tom",
+    "year": 2003,
+    "genre": "Story",
+    "rating": 8.1
+  }
+]
